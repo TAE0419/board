@@ -15,7 +15,7 @@ const PostList = () => {
     <section>
        <h3>게시판 목록</h3>
        { error && <p>{error}</p>}
-       {loading && <p>불러오는 중입니다</p>}
+       {loading && <p className={styles.loading}>불러오는 중입니다</p>}
        {
           posts.length === 0 && !loading ? (<h3>등록된 게시글이 없습니다</h3>) : (
             <table>

@@ -17,7 +17,7 @@
 }
 .link{
     font-size: 15px; font-weight: bold;
-    color: v.$pointColor;
+    color: v.$textColor;
     margin-right: 10px;
 }
 
@@ -50,15 +50,7 @@ span{
     word-break: break-all;      // 단어 중간이라도 강제로 줄바꿈
     overflow-wrap: break-word;
 }
-.flower{
-    width: 500px; height: 600px;
-    background-image: url(../assets/snail2.jpg);
-    background-position: center; 
-    background-repeat: no-repeat;
-    background-size: cover;
-    position: absolute; z-index: -1;
-    border-radius: 50px;
-}
+
 .flower1{
     top:300px; left: 10px;
 }

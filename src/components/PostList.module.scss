@@ -47,6 +47,13 @@ h3{
 }
 .button{
     font-size: 15px;  font-weight: bold;
-    color: v.$pointColor;
+    color: v.$textColor;
     margin-right: 10px;
+}
+
+.loading{
+    font-size: 15px;
+    font-weight: bold;
+    color: v.$textColor;
+    margin-bottom: 10px;
 }
