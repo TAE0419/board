@@ -1,0 +1,18 @@
+@use '../scss/_mixin.scss' as m;
+@use '../scss/_variables.scss' as v;
+
+.auth{
+    display: flex; justify-content: center; align-items: center; gap: 20px;
+}
+
+.authTitle{
+    color: v.$subColor;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.authInput{
+    background-color: v.$bgColor;
+    margin-right: 2px;
+    box-shadow: v.$shadow2;
+}

@@ -1,0 +1,36 @@
+@use '../scss/_mixin.scss' as m;
+@use '../scss/_variables.scss' as v;
+
+body{
+    background-color: v.$bgColor;
+}
+main{
+    height: 100vh;
+    width: 100%;
+    background-color: v.$bgColor;
+    display: flex; align-items: center;
+    flex-direction: column;
+    gap: 50px;
+    position: relative;
+}
+.title{
+    margin-top: 50px;
+    font-size: 70px;
+    font-weight: bold;
+    color: v.$pointColor;
+}
+.flower{
+    width: 100px; height: 100px;
+    background-image: url(../assets/flower.png);
+    background-position: center; 
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    border-radius: 30px; top: 30px;
+}
+.flower1{
+    left:70px;
+}
+.flower2{
+     right: 70px;
+}

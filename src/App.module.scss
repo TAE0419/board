@@ -1,0 +1,19 @@
+@use '../src/scss/_mixin.scss' as m;
+@use '../src/scss/_variables.scss' as v;
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+header{
+    width: 100%;
+    background-color: v.$mainColor;
+    padding: 30px;
+    border-radius: v.$radius;
+    box-shadow: v.$shadow;
+    display: flex;justify-content: center; align-items: center; gap: 850px;
+    
+}

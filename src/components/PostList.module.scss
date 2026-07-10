@@ -1,0 +1,52 @@
+@use '../scss/_mixin.scss' as m;
+@use '../scss/_variables.scss' as v;
+
+
+section{
+    @include m.flexCenter;
+    flex-direction: column;
+    width: 100%;
+    background-color: v.$mainColor;
+    padding: 30px;
+    border-radius: v.$radius;
+    box-shadow: v.$shadow;
+}
+
+h3{
+    font-size: 20px;
+    color: v.$subColor;
+    margin-bottom: 20px;
+}
+
+
+.th{
+    font-size: 14px;
+    font-weight: bold;
+    color: v.$subColor;
+    background-color: v.$bgColor; 
+    border-collapse: collapse; 
+    border: 1px solid v.$lineColor;
+    border-radius: v.$radius;
+    box-shadow: v.$shadow2;
+    width: 200px;
+}
+.td{
+    font-size: 15px;
+    font-weight: bold;
+    color: v.$subColor;
+    width: 200px; height: 60px;
+    text-decoration: none;
+    border-bottom: 2px dotted v.$bgColor;
+}
+.td2{
+    font-size: 15px;
+    font-weight: bold;
+    color: v.$subColor;
+    width: 200px; height: 60px;
+    text-decoration: none;
+}
+.button{
+    font-size: 15px;  font-weight: bold;
+    color: v.$pointColor;
+    margin-right: 10px;
+}
