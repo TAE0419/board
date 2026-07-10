@@ -1,11 +1,17 @@
-import React from 'react'
+import React, { useEffect } from 'react'
 import PostForm from '../components/PostForm'
 import PostList from '../components/PostList'
 import styles from './Board.module.scss'
 import useAuthStore from '../store/authStore'
+import usePostStore from '../store/postStore'
 
 const Board = () => {
   const user = useAuthStore((state) => state.user)
+  const fetchPosts = usePostStore((state) => state.fetchPosts)
+
+  useEffect(() => {
+    fetchPosts()
+  }, [fetchPosts])
 
   return (
     <main>
